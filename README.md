@@ -72,6 +72,7 @@ Skills built by workshop attendees. **Add yours via PR** — see [CONTRIBUTING.m
 
 - [accessibility-checker-by-stranger](skills-we-built/accessibility-checker-by-stranger) — Audit a screen or component against WCAG 2.1 AA: contrast, focus order, target size, alt text.
 - [design-critique-by-stranger](skills-we-built/design-critique-by-stranger) — Structured feedback on a mockup: hierarchy, consistency, copy, and usability — ranked by severity.
+- [web-design-review-by-paulzheng116](skills-we-built/web-design-review-by-paulzheng116) — Review a web interface and produce a prioritized design suggestion document (Markdown), leading with WCAG AA accessibility and backed by visual & interaction feedback.
 
 <!-- Add your skill above this line, under the appropriate category. Create a new category if none fit. -->
 
