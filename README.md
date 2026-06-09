@@ -73,6 +73,10 @@ Skills built by workshop attendees. **Add yours via PR** — see [CONTRIBUTING.m
 - [accessibility-checker-by-stranger](skills-we-built/accessibility-checker-by-stranger) — Audit a screen or component against WCAG 2.1 AA: contrast, focus order, target size, alt text.
 - [design-critique-by-stranger](skills-we-built/design-critique-by-stranger) — Structured feedback on a mockup: hierarchy, consistency, copy, and usability — ranked by severity.
 
+### Workflow & Documentation
+
+- [prd-review-by-desktopofsamuel](skills-we-built/prd-review-by-desktopofsamuel) — Evaluate a PRD from the end-user perspective; surface expectations, feedback questions, and design-readiness before kickoff.
+
 <!-- Add your skill above this line, under the appropriate category. Create a new category if none fit. -->
 
 ---
